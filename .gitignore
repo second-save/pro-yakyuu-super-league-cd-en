@@ -12,3 +12,4 @@ __pycache__/
 headless/obj/
 headless/gpgx-headless
 headless/Makefile.gen
+Screenshot*

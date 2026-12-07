@@ -52,6 +52,8 @@ PAINT = [
  ('STEFC', 0x0af90, 0x000, '483 487 48b 48f 493 497 49b 49f 4a3 4a7 4ab 4af 4b3 4b7 4bb 4bf', '', 'big', 'c', (0, 7, 6)),
  ('STEFC', 0x20be4, 0x500, '500 501 502 503 504 505 506 507 508 509 50a 50b 50c 50d 50e 50f 520 521 / 510 511 512 513 514 515 516 517 518 519 51a 51b 51c 51d 51e 51f 530 531',
   'HOME PARK SELECT', 'big', 'c', BIG),                                                  # ホーム球場セレクト
+ ('STEFC', 0x42930, 0x200, '220 221 222 223 224 225 226 227 / 230 231 232 233 234 235 236 237',
+  'PLAYERS', 'big', 'c', BIG),                                                           # 選手名鑑 (directory league/team select)
  ('STEFC', 0x68e9c, 0x000, '060 061 062 063 064 065 066 067 068 069 06a 06b 06c 06d / 070 071 072 073 074 075 076 077 078 079 07a 07b 07c 07d',
   'MODE SELECT', 'big', 'c', (0, 0xF, 0xB)),
  # pennant schedule (block 09e22 at VRAM tile 0x500): セ/パ・リーグ日程表, NEXT n試合目, bottom menu
@@ -82,6 +84,12 @@ PAINT = [
  # 終了 button (standings / records screens), block 4378a at tile 0x200
  ('STEFC', 0x4378a, 0x200, '200 201 202 203 204 205 / 210 211 212 213 214 215', 'EXIT', 'thin+box', 'c', (4, 2, 0)),
  ('STEFC', 0x4378a, 0x200, '206 207 208 209 20a 20b / 216 217 218 219 21a 21b', 'EXIT', 'thin+box', 'c', (5, 7, 0)),
+ # its in-match copy (BASEBALL 4278c, same layout)
+ ('BASEBALL', 0x4278c, 0x200, '200 201 202 203 204 205 / 210 211 212 213 214 215', 'EXIT', 'thin+box', 'c', (4, 2, 0)),
+ ('BASEBALL', 0x4278c, 0x200, '206 207 208 209 20a 20b / 216 217 218 219 21a 21b', 'EXIT', 'thin+box', 'c', (5, 7, 0)),
+ # pitching leader boards (STEFC block 44368 at tile 0x400): 防御率 / 規定回数 (qualifying innings)
+ ('STEFC', 0x44368, 0x400, '460 461 462 463 / 470 471 472 473', 'ERA', 'thin', 'c', (0, 2, 0)),
+ ('STEFC', 0x44368, 0x400, '464 465 466 467 468 469 / 474 475 476 477 478 479', 'MIN IP', 'thin', 'c', (0, 2, 0)),
  # post-game screens (EDEFC block 45478 at tile 0): 今日の成果, 必要 / あと (points), 終了
  ('EDEFC', 0x45478, 0x000, '180 181 182 183 184 185 186 187 188 189 / 190 191 192 193 194 195 196 197 198 199', 'GAINS', 'bold', 'c', (0, 0xB, 0)),
  ('EDEFC', 0x45478, 0x000, '18a 18b 18c 18d / 19a 19b 19c 19d', 'COST', 'thin', 'c', (0, 0xB, 0)),
