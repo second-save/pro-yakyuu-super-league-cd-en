@@ -1,0 +1,14 @@
+# game data, BIOS and build outputs are never committed
+*.bin
+*.iso
+*.cue
+*.chd
+*.sav
+build/
+work/
+ext/
+__pycache__/
+.DS_Store
+headless/obj/
+headless/gpgx-headless
+headless/Makefile.gen

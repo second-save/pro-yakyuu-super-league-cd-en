@@ -1,0 +1,313 @@
+# index<TAB>japanese<TAB>english (one 6-byte field per player; up to 12 letters A-Z . ' and space)
+# Carp
+0	達_川	Tatsukawa
+1	瀬_戸	Seto
+2	_高_	Ko
+3	正_田	Shoda
+4	小早川	Kobayakawa
+5	野_村	Nomura
+6	銚_子	Choshi
+7	_原_	Hara
+8	江_藤	Eto
+9	フ゛ラウン 	Brown
+10	山_崎	Yamasaki
+11	町_田	Machida
+12	西_田	Nishida
+13	_音_	Oto
+14	前_田	Maeda
+15	石_橋	Ishibashi
+16	佐々岡	Sasaoka
+17	川_口	Kawaguchi
+18	北別府	Kitabeppu
+19	長_富	Nagatomi
+20	津_野	Tsuno
+21	川_端	Kawabata
+22	紀_藤	Kito
+23	石_貫	Ishinuki
+24	大_野	Ono
+# Dragons
+25	矢_野	Yano
+26	中_村	Nakamura
+27	種_田	Taneda
+28	立_浪	Tatsunami
+29	仁_村	Nimura
+30	落_合	Ochiai
+31	宇_野	Uno
+32	長_嶋	Nagashima
+33	彦_野	Hikono
+34	山_口	Yamaguchi
+35	ハ゜ウエル 	Powell
+36	川_又	Kawamata
+37	北_村	Kitamura
+38	南牟礼	Namure
+39	大_豊	Taiho
+40	清_水	Shimizu
+41	今_中	Imanaka
+42	_郭_	Kaku
+43	山_本	Yamamoto
+44	アンダーソン	Anderson
+45	西_本	Nishimoto
+46	小_島	Kojima
+47	上_原	Uehara
+48	与_田	Yoda
+49	森_田	Morita
+# Swallows
+50	古_田	Furuta
+51	君_波	Kiminami
+52	池_山	Ikeyama
+53	長_島	Nagashima
+54	苫_篠	Tomashino
+55	角_富	Kadotomi
+56	ハ゜リテ゛ス	Paredes
+57	広_沢	Hirosawa
+58	杉_浦	Sugiura
+59	ハウエル  	Howell
+60	柳_田	Yanagida
+61	飯_田	Iida
+62	荒_井	Arai
+63	_桒_	Hata
+64	橋_上	Hashigami
+65	土_橋	Dobashi
+66	西_村	Nishimura
+67	川_崎	Kawasaki
+68	加_藤	Kato
+69	内_藤	Naito
+70	宮_本	Miyamoto
+71	角_盈	Sumi
+72	高_野	Takano
+73	中_本	Nakamoto
+74	岡_林	Okabayashi
+# Giants
+75	村_田	Murata
+76	大久保	Okubo
+77	藤_田	Fujita
+78	川_相	Kawai
+79	岡_崎	Okazaki
+80	篠_塚	Shinozuka
+81	_原_	Hara
+82	大_野	Ono
+83	元_木	Motoki
+84	緒_方	Ogata
+85	熊_野	Kumano
+86	吉_村	Yoshimura
+87	駒_田	Komada
+88	大_森	Omori
+89	西_岡	Nishioka
+90	モスビ゛ー 	Moseby
+91	桑_田	Kuwata
+92	斉_藤	Saito
+93	宮_本	Miyamoto
+94	槙_原	Makihara
+95	香_田	Koda
+96	石_毛	Ishige
+97	広_田	Hirota
+98	木_田	Kida
+99	ケアリー  	Cary
+# Whales
+100	谷_繁	Tanishige
+101	秋_元	Akimoto
+102	高_木	Takagi
+103	清_水	Shimizu
+104	高_橋	Takahashi
+105	堀_江	Horie
+106	シーツ	Sheets
+107	長_内	Osanai
+108	進_藤	Shindo
+109	山_崎	Yamazaki
+110	宮_里	Miyazato
+111	鴻_野	Kono
+112	レイノルス゛	Reynolds
+113	屋_鋪	Yashiki
+114	ニ_村	Futamura
+115	白_幡	Shirahata
+116	野_村	Nomura
+117	大_門	Daimon
+118	岡_本	Okamoto
+119	田_辺	Tanabe
+120	斉藤明	Saito A
+121	盛_田	Morita
+122	松_本	Matsumoto
+123	遠_藤	Endo
+124	佐々木	Sasaki
+# Tigers
+125	木_戸	Kido
+126	山_田	Yamada
+127	オマリー  	O'Malley
+128	高_橋	Takahashi
+129	新_庄	Shinjo
+130	和_田	Wada
+131	久_慈	Kuji
+132	古_屋	Furuya
+133	岡_田	Okada
+134	平_田	Hirata
+135	中_野	Nakano
+136	八_木	Yagi
+137	金_森	Kanamori
+138	真_弓	Mayumi
+139	パチョレック	Paciorek
+140	亀_山	Kameyama
+141	猪_俣	Inomata
+142	野_田	Noda
+143	湯_舟	Yufune
+144	葛_西	Kasai
+145	中_込	Nakagomi
+146	仲_田	Nakata
+147	中_西	Nakanishi
+148	久_保	Kubo
+149	田_村	Tamura
+# Lions
+150	大_宮	Omiya
+151	伊_東	Ito
+152	清_原	Kiyohara
+153	苫_篠	Tomashino
+154	_辻_	Tsuji
+155	田_辺	Tanabe
+156	石_毛	Ishige
+157	鈴木健	Suzuki K
+158	奈良原	Narahara
+159	鈴木康	Suzuki Y
+160	秋_山	Akiyama
+161	吉_竹	Yoshitake
+162	_森_	Mori
+163	平_野	Hirano
+164	安_部	Abe
+165	デストラーデ	Destrade
+166	渡辺智	Watanabe T
+167	_郭_	Kaku
+168	工_藤	Kudo
+169	渡辺久	Watanabe H
+170	石_井	Ishii
+171	横_田	Yokota
+172	鈴木哲	Suzuki T
+173	潮_崎	Shiozaki
+174	鹿_取	Katori
+# Buffaloes
+175	山_下	Yamashita
+176	光_山	Mitsuyama
+177	古久保	Furukubo
+178	吉_田	Yoshida
+179	石_井	Ishii
+180	大_石	Oishi
+181	金_村	Kanemura
+182	安_達	Adachi
+183	テ゛ービ゛ス	Davis
+184	鈴_木	Suzuki
+185	村_上	Murakami
+186	新_井	Arai
+187	ブライアント	Bryant
+188	中_根	Nakane
+189	加藤正	Kato M
+190	中_谷	Nakatani
+191	野_茂	Nomo
+192	小_野	Ono
+193	佐々木	Sasaki
+194	高_村	Takamura
+195	高_柳	Takayanagi
+196	阿波野	Awano
+197	山_崎	Yamazaki
+198	佐_野	Sano
+199	赤_堀	Akahori
+# BlueWave
+200	中_嶋	Nakajima
+201	高_嶋	Takashima
+202	福_良	Fukura
+203	山_越	Yamakoshi
+204	トーベ	Tobe
+205	田_口	Taguchi
+206	松_永	Matsunaga
+207	小_川	Ogawa
+208	勝_呂	Suguro
+209	マルチネス 	Martinez
+210	石_嶺	Ishimine
+211	本_西	Motonishi
+212	藤_井	Fujii
+213	高_橋	Takahashi
+214	佐藤和	Sato K
+215	村_上	Murakami
+216	伊藤敦	Ito A
+217	山_沖	Yamaoki
+218	星_野	Hoshino
+219	長谷川	Hasegawa
+220	酒_井	Sakai
+221	高_木	Takagi
+222	伊藤隆	Ito T
+223	シュルシ゛ー	Schulze
+224	佐藤義	Sato Y
+# Fighters
+225	田_村	Tamura
+226	山_中	Yamanaka
+227	広_瀬	Hirose
+228	白井一	Shirai K
+229	住_吉	Sumiyoshi
+230	田中幸	Tanaka Y
+231	ベイス	Bays
+232	大_島	Oshima
+233	小川浩	Ogawa K
+234	藤_島	Fujishima
+235	鈴_木	Suzuki
+236	中_島	Nakajima
+237	マーシャル 	Marshall
+238	ウインタース	Winters
+239	嶋_田	Shimada
+240	田中実	Tanaka M
+241	柴_田	Shibata
+242	酒_井	Sakai
+243	西_崎	Nishizaki
+244	武_田	Takeda
+245	松_浦	Matsuura
+246	小_島	Kojima
+247	内_山	Uchiyama
+248	金_石	Kaneishi
+249	白井康	Shirai Y
+# Hawks
+250	吉_永	Yoshinaga
+251	内_田	Uchida
+252	浜_名	Hamana
+253	小_川	Ogawa
+254	藤_本	Fujimoto
+255	湯上谷	Yugeta
+256	水_上	Mizukami
+257	内之倉	Uchinokura
+258	フ゛ーマー 	Boomer
+259	ラ_ガ	Laga
+260	大_野	Ono
+261	佐々木	Sasaki
+262	岸_川	Kishikawa
+263	山_本	Yamamoto
+264	広_永	Hironaga
+265	門_田	Kadota
+266	村_田	Murata
+267	本_原	Motohara
+268	タネル	Tunnell
+269	木_村	Kimura
+270	吉_田	Yoshida
+271	杉_本	Sugimoto
+272	若田部	Wakatabe
+273	山_内	Yamauchi
+274	池_田	Ikeda
+# Marines
+275	福_沢	Fukuzawa
+276	青_柳	Aoyagi
+277	初_芝	Hatsushiba
+278	愛_甲	Aiko
+279	_堀_	Hori
+280	上_川	Uekawa
+281	南_渕	Nabuchi
+282	佐藤兼	Sato K
+283	横_田	Yokota
+284	西_村	Nishimura
+285	モトリー  	Motley
+286	マックス  	Max
+287	古_川	Furukawa
+288	山_下	Yamashita
+289	高_沢	Takazawa
+290	平_井	Hirai
+291	園_川	Sonokawa
+292	小宮山	Komiyama
+293	前_田	Maeda
+294	河_本	Kawamoto
+295	牛_島	Ushijima
+296	_荘_	So
+297	伊良部	Irabu
+298	平_沼	Hiranuma
+299	白_武	Shiratake
